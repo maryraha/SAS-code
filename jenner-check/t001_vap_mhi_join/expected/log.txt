@@ -1,0 +1,45 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA VAP_states
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote VAP_states (11 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MHI_states
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote MHI_states (11 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table joined1 created.
+NOTE: Table unmatchd1 created.
+NOTE: Table unmatchd2 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA joined2
+
+
+NOTE: Read 2 rows from unmatchd2.
+NOTE: Wrote joined2 (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table finaltable created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=finaltable
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

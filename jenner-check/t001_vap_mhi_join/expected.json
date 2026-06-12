@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T05:14:44Z",
+  "_captured_run_id": "r_019eba40be267623b41e9b2ae53ac69f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote VAP_states (11 rows, 3 columns)",
+    "Wrote MHI_states (11 rows, 3 columns)",
+    "Table joined1 created",
+    "Table finaltable created",
+    "PROC PRINT completed: 2 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_vap_mhi_join",
+  "source_file": "VA_sample code.sas",
+  "source_blob_sha": "daf8e37b44cc5bc05bd9c72a9b5a8d3713d3370d",
+  "source_commit": "e65db7bf2b852404b4a9d9a1e83a82ec04cf0c8f",
+  "tier": "real_data",
+  "notes": "Core PROC SQL join + PRXCHANGE cleaning + SPEDIS fuzzy county matching. Mock data (11 counties, 2 states with name mismatches) substitutes the two Excel files. COMPGED replaced with SPEDIS (COMPGED not yet in Jenner SQL engine — regression test 403073 filed). Exact matches + fuzzy matches for 'STE. GENEVIEVE'/'SAINTE GENEVIEVE' and 'FAIRBANKS N. STAR'/'FAIRBANKS NORTH STAR' verified."
+}

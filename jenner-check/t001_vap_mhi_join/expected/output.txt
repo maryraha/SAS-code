@@ -1,0 +1,16 @@
+                                Veteran Population and Median Household Income by County                                
+
+  Obs     STATE                COUNTY  MEDIAN_HOUSEHOLD_INCOME  VETERAN_POPULATION
+    1  ALASKA    FAIRBANKS NORTH STAR                   72,500               3,245
+    2  MISSOURI  SAINTE GENEVIEVE                       53,000               1,050
+
+                          Summary Statistics — Veteran Population and Median Household Income                           
+
+                                                  The MEANS Procedure
+
+ Variable                       N             Mean          Minimum          Maximum
+ -----------------------------------------------------------------------------------
+ Veteran_Population             2     2147.5000000     1050.0000000     3245.0000000
+ Median_Household_Income        2           62,750           53,000           72,500
+ -----------------------------------------------------------------------------------
+
