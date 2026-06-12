@@ -1,0 +1,19 @@
+PROC SGPANEL Output
+Data: finaltable
+
+Variables: State, County, Median_Household_Income, Veteran_Population
+
+     State      County  Median_Household_Income  Veteran_Population
+----------  ----------  -----------------------  ------------------
+    ALASKA   ANCHORAGE                    82000               18750
+    ALASKA  FAIRBANKS NORTH STAR                    72500                3245
+    ALASKA      JUNEAU                    81000                1200
+CALIFORNIA  LOS ANGELES                    68000               75300
+CALIFORNIA   SAN DIEGO                    79000               62100
+CALIFORNIA      ORANGE                    86000               31400
+  VIRGINIA     FAIRFAX                   121000               28100
+  VIRGINIA  VIRGINIA BEACH CITY                    69000               35000
+  VIRGINIA   ARLINGTON                   115000               11200
+
+Median_Household_Income: N=9, Min=68000.0000, Max=121000.0000, Mean=85944.4444, Sum=773500.0000
+Veteran_Population: N=9, Min=1200.0000, Max=75300.0000, Mean=29588.3333, Sum=266295.0000
